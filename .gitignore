@@ -1,0 +1,18 @@
+# Configuração local com credenciais — nunca commitar
+firmware/config.h
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build do firmware (Arduino/PlatformIO)
+build/
+.pio/
+*.bin
+*.elf
+
+# IDE
+.vscode/
+.idea/

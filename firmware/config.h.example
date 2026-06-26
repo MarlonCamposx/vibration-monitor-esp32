@@ -1,0 +1,13 @@
+#pragma once
+
+// Copie este arquivo para "config.h" e preencha com os seus dados reais.
+
+const char* WIFI_SSID     = "SUA_REDE_AQUI";
+const char* WIFI_PASSWORD = "SUA_SENHA_AQUI";
+
+IPAddress LOCAL_IP(192, 168, 0, 100);
+IPAddress GATEWAY(192, 168, 0, 1);
+IPAddress SUBNET(255, 255, 255, 0);
+
+IPAddress REMOTE_IP(192, 168, 0, 50);
+const uint16_t REMOTE_PORT = 5000;
